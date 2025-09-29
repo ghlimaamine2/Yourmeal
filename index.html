@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Yrmeals</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stylish Meal Menu</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>Choose Your Meal</h1>
+
+<form id="orderForm" action="https://formspree.io/f/myznevdv" method="POST">
+
+  <!-- 1. Chicken & Rice -->
+  <div class="meal">
+    <h2>1. Chicken & Rice</h2>
+    <strong>Chicken:</strong>
+    <div class="option">
+      <input type="checkbox" id="chicken150" data-price="11" data-calories="248" />
+      <label for="chicken150">150g - 11 DH - 248 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="chicken200" data-price="15" data-calories="330" />
+      <label for="chicken200">200g - 15 DH - 330 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="chicken250" data-price="18" data-calories="413" />
+      <label for="chicken250">250g - 18 DH - 413 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+
+    <strong>Rice:</strong>
+    <div class="option">
+      <input type="checkbox" id="rice150" data-price="3" data-calories="195" />
+      <label for="rice150">150g - 3 DH - 195 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="rice200" data-price="4" data-calories="260" />
+      <label for="rice200">200g - 4 DH - 260 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="rice250" data-price="4.5" data-calories="325" />
+      <label for="rice250">250g - 4.5 DH - 325 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+
+    <div class="price-display"></div>
+    <div class="calories-display"></div>
+    <div class="nutrition-display"></div>
+  </div>
+
+  <!-- 2. Tacos & Juice -->
+  <div class="meal">
+    <h2>2. Tacos & Juice</h2>
+    <strong>Tacos:</strong>
+    <div class="option">
+      <input type="checkbox" id="tacosNormal" data-price="25" data-calories="478" />
+      <label for="tacosNormal">Normal - 25 DH - 478 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="tacosLarge" data-price="35" data-calories="560" />
+      <label for="tacosLarge">Large - 35 DH - 560 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <strong>Juice:</strong>
+    <div class="option">
+      <input type="checkbox" id="juiceBanana" data-price="7" data-calories="235" />
+      <label for="juiceBanana">Banana - 7 DH - 235 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="juiceAvocadoSmall" data-price="12" data-calories="250" />
+      <label for="juiceAvocadoSmall">Avocado small - 12 DH - 250 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="juiceAvocadoLarge" data-price="18" data-calories="370" />
+      <label for="juiceAvocadoLarge">Avocado Large - 18 DH - 370 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+
+    <div class="price-display"></div>
+    <div class="calories-display"></div>
+    <div class="nutrition-display"></div>
+  </div>
+
+  <!-- 3. Pizza & Drink -->
+  <div class="meal">
+    <h2>3. Pizza & Drink</h2>
+    <strong>Pizza:</strong>
+    <div class="option">
+      <input type="checkbox" id="pizzaSmall" data-price="20" data-calories="700" />
+      <label for="pizzaSmall">Small - 20 DH - 700 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="pizzaMedium" data-price="30" data-calories="1000" />
+      <label for="pizzaMedium">Medium - 30 DH - 1000 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <strong>Drink:</strong>
+    <div class="option">
+      <input type="checkbox" id="drinkCan" data-price="5" data-calories="140" />
+      <label for="drinkCan">Can - 5 DH - 140 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="drinkBottle" data-price="8" data-calories="250" />
+      <label for="drinkBottle">Bottle - 8 DH - 250 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+
+    <div class="price-display"></div>
+    <div class="calories-display"></div>
+    <div class="nutrition-display"></div>
+  </div>
+
+  <!-- 4. Panini -->
+  <div class="meal">
+    <h2>4. Panini</h2>
+    <div class="option">
+      <input type="checkbox" id="paniniFromage" data-price="10" data-calories="450" />
+      <label for="paniniFromage">Fromage - 10 DH - 450 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="paniniThon" data-price="12" data-calories="480" />
+      <label for="paniniThon">Thon - 12 DH - 480 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+    <div class="option">
+      <input type="checkbox" id="paniniMixte" data-price="15" data-calories="520" />
+      <label for="paniniMixte">Mixte - 15 DH - 520 cal</label>
+      <input type="number" min="1" value="1" class="quantity" disabled>
+    </div>
+
+    <div class="price-display"></div>
+    <div class="calories-display"></div>
+    <div class="nutrition-display"></div>
+  </div>
+
+  <!-- Hidden inputs for Formspree -->
+  <input type="hidden" name="totalPrice" id="formTotalPrice">
+  <input type="hidden" name="totalCalories" id="formTotalCalories">
+  <input type="hidden" name="totalProtein" id="formTotalProtein">
+  <input type="hidden" name="totalCarbs" id="formTotalCarbs">
+  <input type="hidden" name="totalFat" id="formTotalFat">
+  <input type="hidden" name="orderItems" id="orderItems">
+
+  <div id="totalPrice" class="total-price">Total Price: 0 DH</div>
+  <div id="totalCalories" class="total-calories">Total Calories: 0 cal</div>
+  <div id="totalNutrition" class="total-nutrition"></div>
+
+  <button id="submitBtn" type="submit">Submit Order</button>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
